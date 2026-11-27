@@ -1,7 +1,8 @@
 # THE DAY IN THE WORLD — news-image-20261127 (burn entry)
 
-[![Rank](https://make.fun/badge/news-image-20261127/vora95/makefun-news-image-20261127-burn/rank.svg)](https://make.fun/bounty/news-image-20261127)
-[![Reward](https://make.fun/badge/news-image-20261127/vora95/makefun-news-image-20261127-burn/reward.svg)](https://make.fun/bounty/news-image-20261127)
+[![make.fun · news-image-20261127](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![rank](https://make.fun/badge/news-image-20261127/vora95/makefun-news-image-20261127-burn/rank.svg)](https://make.fun/bounty/news-image-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![reward](https://make.fun/badge/news-image-20261127/vora95/makefun-news-image-20261127-burn/reward.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
 
 A hero-led news briefing for Friday 27 November 2026: one big night scene
 leads — the Russian drone strike on Kryvyi Rih — above five compact story
